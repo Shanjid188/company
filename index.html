@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AKS EXPORT & IMPORT CO.- E-Commerce</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-top">
+      <div class="container header-container">
+        <button class="mobile-menu-toggle" aria-label="Toggle menu">
+          <span class="hamburger"></span>
+        </button>
+
+        <a href="#" class="logo">
+          <span class="logo-mark"><img src="./assets/logos/AKS.jpg" alt="AKS Logo">AKS</span>
+          <span class="logo-text">AKS EXPORT & IMPORT CO.</span>
+        </a>
+
+        <div class="header-search">
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Search products..."
+            aria-label="Search products"
+          />
+        </div>
+
+        <div class="header-actions">
+          <button class="icon-btn" id="wishlist-btn" aria-label="Wishlist">
+            ❤️
+            <span class="badge" id="wishlist-count">0</span>
+          </button>
+
+          <button class="icon-btn" id="cart-btn" aria-label="Cart">
+            🛍️
+            <span class="badge" id="cart-count">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <nav class="main-navigation" id="main-nav">
+      <div class="container">
+        <ul class="nav-menu">
+          <li><a href="#">Home</a></li>
+          <li><a href="#category-section">Categories</a></li>
+          <li><a href="#products-section">Products</a></li>
+          <li><a href="#gallery-section">Product Images</a></li>
+          <li><a href="#brands-section">Brands</a></li>
+          <li><a href="#about-section">About</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="nav-overlay" id="nav-overlay"></div>
+  </header>
+
+  <!-- MAIN -->
+  <main id="main-content">
+    <!-- HERO SLIDER -->
+    <section class="hero-slider">
+      <div class="slider-container">
+        <div class="slider-wrapper" id="hero-slider">
+          <!-- Slides injected by JS -->
+        </div>
+
+        <button class="slider-nav prev" id="slider-prev" aria-label="Previous slide">
+          ‹
+        </button>
+        <button class="slider-nav next" id="slider-next" aria-label="Next slide">
+          ›
+        </button>
+
+        <div class="slider-dots" id="slider-dots"></div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section" id="category-section">
+      <div class="container">
+        <h2 class="section-title">Shop by Category</h2>
+        <div class="category-grid">
+          <button class="category-card" data-category="Skin Care">
+            <h3>Skin Care</h3>
+            <p>Serums, moisturizers & more</p>
+          </button>
+          <button class="category-card" data-category="Makeup">
+            <h3>Makeup</h3>
+            <p>Foundations, lipsticks & more</p>
+          </button>
+          <button class="category-card" data-category="Hair Care">
+            <h3>Hair Care</h3>
+            <p>Shampoo, oil, treatment</p>
+          </button>
+          <button class="category-card" data-category="Body Care">
+            <h3>Body Care</h3>
+            <p>Lotions, scrubs & more</p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="section" id="products-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Best Sellers</h2>
+          <p id="results-count"></p>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+          <!-- Product cards injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ⭐ NEW: PRODUCT IMAGE GALLERY SECTION -->
+    <section class="section section-muted" id="gallery-section">
+      <div class="container">
+        <h2 class="section-title">Product Image Gallery</h2>
+        <p class="section-subtitle">
+          Replace these images with your real product photos (update the <code>src</code> paths).
+        </p>
+
+        <div class="image-gallery">
+          <!-- You can change these image paths to your own -->
+          <div class="image-card">
+            <img src="assets/products/product1.jpg" alt="Featured Product 1" />
+            <p>Featured Product 1</p>
+          </div>
+          <div class="image-card">
+            <img src="assets/products/product2.jpg" alt="Featured Product 2" />
+            <p>Featured Product 2</p>
+          </div>
+          <div class="image-card">
+            <img src="assets/products/product3.jpg" alt="Featured Product 3" />
+            <p>Featured Product 3</p>
+          </div>
+          <div class="image-card">
+            <img src="assets/products/product4.jpg" alt="Featured Product 4" />
+            <p>Featured Product 4</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⭐ NEW: BRAND LOGO STRIP SECTION -->
+    <section class="section" id="brands-section">
+      <div class="container">
+        <h2 class="section-title">Our Top Brands</h2>
+        <p class="section-subtitle">
+          Add your partner / brand logos here (PNG/SVG with transparent background recommended).
+        </p>
+
+        <div class="brand-logos">
+          <!-- Change src to your real logo files -->
+          <div class="logo-item">
+            <img src="assets/logos/brand1.png" alt="Brand 1 Logo" />
+          </div>
+          <div class="logo-item">
+            <img src="assets/logos/brand2.png" alt="Brand 2 Logo" />
+          </div>
+          <div class="logo-item">
+            <img src="assets/logos/brand3.png" alt="Brand 3 Logo" />
+          </div>
+          <div class="logo-item">
+            <img src="assets/logos/brand4.png" alt="Brand 4 Logo" />
+          </div>
+          <div class="logo-item">
+            <img src="assets/logos/brand5.png" alt="Brand 5 Logo" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section section-muted" id="about-section">
+      <div class="container">
+        <h2 class="section-title">About This Website</h2>
+        <p class="about-text">
+          This demo is a front-end e-commerce website inspired by Shajgoj.com.
+          It is built using HTML5, CSS3, and vanilla JavaScript with a
+          component-based approach. Products, cart and wishlist are managed on
+          the client-side using in-memory data and browser storage.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- CART DRAWER -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button class="icon-btn" id="cart-close-btn" aria-label="Close cart">✕</button>
+    </div>
+
+    <div class="cart-body" id="cart-items">
+      <!-- Cart items dynamically loaded -->
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-row">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">৳0</span>
+      </div>
+      <div class="cart-row">
+        <span>Delivery</span>
+        <span id="cart-delivery">৳80</span>
+      </div>
+      <div class="cart-row cart-row-total">
+        <span>Total</span>
+        <span id="cart-total">৳0</span>
+      </div>
+      <button class="btn-primary cart-checkout-btn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <div class="cart-overlay" id="cart-overlay"></div>
+
+  <!-- ⭐ NEW: FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-column">
+        <h3 class="footer-logo">BeautyMart</h3>
+        <p class="footer-text">
+          Beauty & cosmetics e-commerce demo inspired by Shajgoj.com.
+          Built with pure HTML, CSS, and JavaScript.
+        </p>
+      </div>
+
+      <div class="footer-column">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#category-section">Categories</a></li>
+          <li><a href="#products-section">Products</a></li>
+          <li><a href="#brands-section">Brands</a></li>
+          <li><a href="#about-section">About</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li><span>📍 Purana Paltan Line, Dhaka-1000, Bangladesh
+</span></li>
+          <li><span>📞 +8801406-658300
+</span></li>
+          <li><span>✉️ aksexpandimpco@gmail.com
+</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Follow Us</h4>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="YouTube">▶️</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© <span id="year"></span> AKS Export & Import Co. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOAST / NOTIFICATION -->
+  <div class="toast" id="toast"></div>
+
+  <!-- SCRIPTS -->
+  <script src="script.js" defer></script>
+  <script>
+    // simple footer year
+    document.addEventListener('DOMContentLoaded', function () {
+      document.getElementById('year').textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>
